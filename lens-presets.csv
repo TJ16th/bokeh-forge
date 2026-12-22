@@ -1,0 +1,45 @@
+manufacturer,preset_id,model,telephoto_focal_mm,max_aperture_at_telephoto,filter_diameter_mm,sensor,manufacturer_reference
+Nikon,n55-200,AF-S DX 55-200mm f/4-5.6G ED VR II,200.0,5.6,52.0,apsc,https://download.nikonimglib.com/archive2/3BneE00BdgFI02ETIeP57RZfF257/D5500UM_NT%28Jp%2903.pdf#page=154
+Nikon,n70-300,AF-P DX 70-300mm f/4.5-6.3G ED VR,300.0,6.3,58.0,apsc,https://www.nikonusa.com/p/af-p-dx-nikkor-70-300mm-f45-63g-ed-vr/20062
+Nikon,nz50-250,Z DX 50-250mm f/4.5-6.3 VR,250.0,6.3,62.0,apsc,https://nij.nikon.com/products/lineup/nikkor/zmount/nikkor_z_dx_50-250mm_f45-63_vr/spec.html
+Nikon,nz70-180,Z 70-180mm f/2.8,180.0,2.8,67.0,ff,https://www.nikonusa.com/p/nikkor-z-70-180mm-f28/20120/overview
+Nikon,nz70-200,Z 70-200mm f/2.8 VR S,200.0,2.8,77.0,ff,https://nij.nikon.com/products/lineup/nikkor/zmount/nikkor_z_70-200mm_f28_vr_s/spec.html
+Nikon,nz85,Z 85mm f/1.8 S,85.0,1.8,67.0,ff,https://nij.nikon.com/products/lineup/nikkor/zmount/nikkor_z_85mm_f18_s/spec.html
+Nikon,n130-110,1 NIKKOR VR 30-110mm f/3.8-5.6,110.0,5.6,40.5,one,https://nij.nikon.com/products/lineup/nikkor/1mount/1_nikkor_vr_30-110mm_f38-56/spec.html
+Nikon,n80-400,AF-S 80-400mm f/4.5-5.6G ED VR,400,5.6,77,ff,https://nij.nikon.com/products/lineup/nikkor/fmount/af-s_nikkor_80-400mm_f45-56g_ed_vr/spec.html
+Nikon,nz100-400,Z 100-400mm f/4.5-5.6 VR S,400,5.6,77,ff,https://nij.nikon.com/products/lineup/nikkor/zmount/nikkor_z_100-400mm_f45-56_vr_s/spec.html
+Nikon,nz180-600,Z 180-600mm f/5.6-6.3 VR,600,6.3,95,ff,https://nij.nikon.com/products/lineup/nikkor/zmount/nikkor_z_180-600mm_f56-63_vr/spec.html
+Canon,c55-250,EF-S 55-250mm f/4-5.6 IS STM,250.0,5.6,58.0,apsc,https://www.usa.canon.com/support/p/ef-s-55-250mm-f-4-5-6-is-stm
+Canon,cr55-210,RF-S 55-210mm F5-7.1 IS STM,210.0,7.1,55.0,apsc,https://www.usa.canon.com/support/p/rf-s55-210mm-f5-7-1-is-stm
+Canon,cr70-200,RF 70-200mm F2.8 L IS USM,200.0,2.8,77.0,ff,https://www.usa.canon.com/support/p/rf70-200mm-f2-8-l-is-usm
+Canon,cr100-400,RF 100-400mm F5.6-8 IS USM,400.0,8.0,67.0,ff,https://downloads.canon.com/DMSD/rf100-400f5.6-8-isusm/RF100-400mm-F5.6-8-IS-USM_Downloadable-Spec-Sheet_V1.0.pdf
+Canon,cr85,RF 85mm F2 MACRO IS STM,85.0,2.0,67.0,ff,https://www.cla.canon.com/en/p/rf-85mm-f-2-macro-is-stm
+Canon,cef100-400ii,EF 100-400mm f/4.5-5.6L IS II USM,400,5.6,77,ff,https://www.cla.canon.com/en/p/ef-100-400mm-f-4-5-5-6l-is-ii-usm
+Canon,cr100-500,RF 100-500mm F4.5-7.1 L IS USM,500,7.1,77,ff,https://personal.canon.jp/product/camera/rf/rf100-500-f45-71l/spec
+Canon,cr200-800,RF 200-800mm F6.3-9 IS USM,800,9,95,ff,https://personal.canon.jp/product/camera/rf/rf200-800-f63-9/spec
+Sony,s55-210,E 55-210mm F4.5-6.3 OSS,210.0,6.3,49.0,apsc,https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel55210/specifications
+Sony,s70-350,E 70-350mm F4.5-6.3 G OSS,350.0,6.3,67.0,apsc,https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel70350g/specifications
+Sony,s70-200,FE 70-200mm F2.8 GM OSS II,200.0,2.8,77.0,ff,https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel70200gm2/specifications
+Sony,s85,FE 85mm F1.8,85.0,1.8,67.0,ff,https://www.sony.com/lr/electronics/camera-lenses/sel85f18/specifications
+Sony,s100-400,FE 100-400mm F4.5-5.6 GM OSS,400,5.6,77,ff,https://www.sony.jp/ichigan/products/SEL100400GM/
+Sony,s200-600,FE 200-600mm F5.6-6.3 G OSS,600,6.3,95,ff,https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel200600g/specifications
+Fujifilm,f50-230,XC 50-230mm F4.5-6.7 OIS II,230.0,6.7,58.0,apsc,https://www.fujifilm-x.com/ja-jp/products/lenses/xc50-230mmf45-67-ois-ii/specifications/
+Fujifilm,f55-200,XF 55-200mm F3.5-4.8 R LM OIS,200.0,4.8,62.0,apsc,https://www.fujifilm-x.com/ja-jp/products/lenses/xf55-200mmf35-48-r-lm-ois/specifications/
+Fujifilm,f56,XF 56mm F1.2 R WR,56.0,1.2,67.0,apsc,https://www.fujifilm-x.com/ja-jp/products/lenses/xf56mmf12-r-wr/specifications/
+Fujifilm,f100-400,XF 100-400mm F4.5-5.6 R LM OIS WR,400,5.6,77,apsc,https://www.fujifilm-x.com/ja-jp/products/lenses/xf100-400mmf45-56-r-lm-ois-wr/specifications/
+Fujifilm,f150-600,XF 150-600mm F5.6-8 R LM OIS WR,600,8,82,apsc,https://www.fujifilm-x.com/ja-jp/products/lenses/xf150-600mmf56-8-r-lm-ois-wr/specifications/
+OM SYSTEM / Olympus,om40-150,M.ZUIKO ED 40-150mm F4-5.6 R,150.0,5.6,58.0,mft,https://jp.omsystem.com/product/lens/zoom/mzuiko/40-150_40-56_r/spec.html
+OM SYSTEM / Olympus,om45,M.ZUIKO DIGITAL 45mm F1.8,45.0,1.8,37.0,mft,https://jp.omsystem.com/product/lens/single/premi/45_18/spec.html
+OM SYSTEM / Olympus,om75,M.ZUIKO ED 75mm F1.8,75.0,1.8,58.0,mft,https://jp.omsystem.com/product/lens/single/premi/75_18/spec.html
+OM SYSTEM / Olympus,om100-400,M.ZUIKO ED 100-400mm F5.0-6.3 IS / IS II,400,6.3,72,mft,https://support.jp.omsystem.com/jp/support/cs/qa/content/007347/index.html
+Panasonic / LUMIX,p45-150,G VARIO 45-150mm F4-5.6 ASPH. MEGA O.I.S.,150.0,5.6,52.0,mft,https://help.na.panasonic.com/wp-content/uploads/2023/02/HFS45150_VQT4J89_ENG.pdf#page=10
+Panasonic / LUMIX,p42,G 42.5mm F1.7 ASPH. POWER O.I.S.,42.5,1.7,37.0,mft,https://www.panasonic.com/au/consumer/lumix-cameras-video-cameras/lumix-camera-lenses/lumix-g-lenses/h-hs043e.html
+Panasonic / LUMIX,p100-400ii,LEICA DG VARIO-ELMAR 100-400mm F4-6.3 II,400,6.3,72,mft,https://panasonic.jp/dc/products/H-RSA100400/spec.html
+Sigma,sig56a,56mm F1.4 DC DN Contemporary (APS-C),56.0,1.4,55.0,apsc,https://www.sigma-global.com/en/lenses/c018_56_14/?tab=technology
+Sigma,sig56m,56mm F1.4 DC DN Contemporary (MFT),56.0,1.4,55.0,mft,https://www.sigma-global.com/jp/support/download/56mm_F14_DC_DN_C018.pdf#page=1
+Sigma,sig100-400,100-400mm F5-6.3 DG DN OS Contemporary,400.0,6.3,67.0,ff,https://www.sigma-global.com/jp/lenses/c020_100_400_5_63/
+Sigma,sig150-600,150-600mm F5-6.3 DG DN OS Sports,600,6.3,95,ff,https://www.sigma-global.com/en/lenses/s021_150_600_5_63/
+Tamron,tam70-300,70-300mm F/4.5-6.3 Di III RXD (A047),300.0,6.3,67.0,ff,https://www.tamron.com/global/consumer/lenses/a047/spec.html
+Tamron,tam70-180,70-180mm F/2.8 Di III VC VXD G2 (A065),180.0,2.8,67.0,ff,https://www.tamron.com/jp/consumer/lenses/a065/spec.html
+Tamron,tam50-400,50-400mm F/4.5-6.3 Di III VC VXD (A067),400,6.3,67,ff,https://www.tamron.com/jp/consumer/lenses/a067/spec.html
+Tamron,tam150-500,150-500mm F/5-6.7 Di III VC VXD (A057),500,6.7,82,ff,https://www.tamron.com/jp/consumer/lenses/a057/spec.html
