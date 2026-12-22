@@ -6,6 +6,14 @@
 
 SVGのシルエットから、カメラレンズ前面に装着するFDM用ボケフィルターを設計するブラウザアプリです。外部サービス・サーバー・アカウントは不要です。SVGと生成3Dモデルはブラウザ内で処理されます。
 
+### ライセンス・利用規約
+
+Bokeh Forge は非商用利用のための無料ツールです。ソフトウェアは PolyForm Noncommercial License 1.0.0、オリジナルの柄・画像・保護される造形データは CC BY-NC 4.0（いずれも権利を有する範囲）です。撮影作品の商用利用と、そのための個人・個人事業主による設計・造形は追加許諾されます。フィルター本体や生成データの商用販売・商用サービス化は個別許諾が必要です。
+
+- [ライセンス（日本語・English）](LICENSE.md)
+- [利用規約（日本語・English）](TERMS.md)
+- [公開ページのライセンス・利用規約](https://tj16th.github.io/bokeh-forge/terms.html)
+
 ### 使い方
 
 1. メーカー別のレンズプリセット（44設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
@@ -109,11 +117,19 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-gi
 - カラー刻印は余白が不足する場合に省略されます。フィラメントの色設定・印刷条件は各スライサーで設定してください。
 - 撮影シミュは薄レンズの近似で、生成画像を用いたものです。口径食・収差・回折・実測光は再現しません。APS-Cサイズは代表値23.5mmです。広画角では背景を鏡像補完します。
 
-公開リポジトリはソースを閲覧可能とします。再配布・改変に関するライセンスは公開者が決定してください。メーカー名・製品名は適合レンズを識別するためのものです。
+ソースの再配布・改変及び生成データの利用は [ライセンス](LICENSE.md) と [利用規約](TERMS.md) に従ってください。メーカー名・製品名は適合レンズを識別するためのものです。
 
 ## English
 
 Bokeh Forge turns SVG silhouettes into 3D-printable custom lens-front bokeh masks. It performs geometry generation and simulation entirely in your browser, with no server or account required.
+
+### License and terms of use
+
+Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncommercial License 1.0.0; original patterns, images and protected filter designs are under CC BY-NC 4.0, to the extent the project can license them. Additional permission covers commercial photography and video by individuals and sole proprietors. Selling filter data or physical filters, or commercializing the app, requires separate permission.
+
+- [License (日本語 / English)](LICENSE.md)
+- [Terms of use (日本語 / English)](TERMS.md)
+- [Public license and terms page](https://tj16th.github.io/bokeh-forge/terms.html)
 
 ### Quick start
 
@@ -196,7 +212,7 @@ The optional inlay creates a shallow, matching pocket and a separate color mesh 
 ### Publish with GitHub Pages
 
 1. Create a public GitHub repository.
-2. Upload the four files from this ZIP to its root and commit to `main`.
+2. Upload the package files to its root and commit to `main`. Include `LICENSE.md`, `TERMS.md`, and `terms.html` when publishing the licensed edition.
 3. Under **Settings → Pages → Build and deployment**, select **Deploy from a branch**, `main`, and `/(root)`.
 4. Save and share the URL once GitHub reports that your deployment is live.
 
@@ -211,7 +227,7 @@ You can also open `index.html` directly offline. A WebGL2-capable modern browser
 - Printability warnings are approximate based on nozzle size and two-dimensional morphology, not a replacement for slicing and inspection.
 - The inlay is omitted when there is insufficient margin. Generic 3MF is not a preconfigured printer-specific project.
 - Bokeh rendering is a thin-lens approximation with generated images. It does not model off-axis pupil clipping, aberrations, diffraction or real-world metering. APS-C uses a representative 23.5 mm long side; wide backgrounds use mirrored extension.
-- The publisher should choose the source and model redistribution license before publication. Product names identify compatible lenses and do not imply endorsement.
+- Use and redistribution are subject to the [license](LICENSE.md) and [terms of use](TERMS.md). Product names identify compatible lenses and do not imply endorsement.
 
 ### v1.9 portrait asset / 撮影シミュレーション
 
