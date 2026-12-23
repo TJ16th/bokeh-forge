@@ -1,4 +1,4 @@
-# Bokeh Forge v1.12.0 · ボケフィルター工房
+# Bokeh Forge v1.13.0 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -17,10 +17,13 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 ### 使い方
 
 1. メーカー別のレンズプリセット（44設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
-2. 43種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
+2. 49種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.13.0：光学効果の柄を追加
+承認済みの6柄（渦巻き、二重渦、三重渦、細環状絞り、太環状絞り、二重環状絞り）を追加。環状開口の中心部を3本の放射状の支持部で外周につなぎ、FDMで孤立部分が生じない構造としました。従来のAPD5柄と合わせて「光学効果」カテゴリに11柄を収録。全49柄、6カテゴリ。環状開口は輪郭の強調やリングボケを模擬するものであり、レンズの実際の収差による二線ボケ・渦巻きボケを完全に再現するものではありません。小さい開口では造形チェックを確認してください。
 
 ### v1.12.0：動物シリーズと柄のカテゴリ
 承認済みのオリジナル動物10柄（ウサギ、キツネ、パンダ、フクロウ、ペンギン、ゾウ、イルカ、カメ、カピバラ（温泉）、タコ）を追加。既存の20基本柄、妖怪・ホラー8柄、APD5柄は保持しています。カテゴリ切り替えで基本図形6・自然／季節5・動物17・趣味／アイテム2・妖怪／ホラー8・APD5の全43柄を選択できます。ファイル読み込みは常時利用可能で、カテゴリ閲覧だけでは選択中の柄を変更しません。
@@ -146,10 +149,13 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 ### Quick start
 
 1. Select one of 44 lens settings. Telephoto zooms use their longest focal length and maximum aperture at that end. Filter diameter, default thread pitch, sensor format and recommended opening are set automatically.
-2. Choose one of 43 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
+2. Choose one of 49 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.13.0: Optical effects
+Six approved apertures: Spiral, Double swirl, Triple swirl, Thin annulus, Wide annulus and Double annulus. Annular patterns use three radial supports to retain the central island. Together with the existing five APD patterns, the Optical effects category contains 11 presets (49 total across six categories). These are geometric aperture approximations of rim-enhanced or ring-shaped bokeh, not full simulations of lens aberrations. Check printability for small apertures.
 
 ### v1.12.0: Animal series and pattern categories
 Ten new original animal designs: Rabbit, Fox, Panda, Owl, Penguin, Elephant, Dolphin, Turtle, Capybara (hot spring), and Octopus. All existing patterns remain. Browse 43 presets by category: 6 shapes/symbols, 5 nature/seasonal, 17 animals, 2 hobbies/objects, 8 yokai/horror, and 5 APD. File import remains available; switching categories alone does not change the current aperture.
