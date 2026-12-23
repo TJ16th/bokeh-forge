@@ -1,4 +1,4 @@
-# Bokeh Forge v1.10.0 · ボケフィルター工房
+# Bokeh Forge v1.11.0 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -17,10 +17,13 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 ### 使い方
 
 1. メーカー別のレンズプリセット（44設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
-2. 25種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
+2. 33種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.11.0：妖怪・ホラーシリーズ
+「妖怪・ホラー」専用の8種類を追加。おばけ、人魂、海坊主、唐傘おばけ、鬼、ゾンビの手、ドクロ、コウモリ。目や口などの遮光部分は外周の樹脂へ連結し、0.4mmノズルでの造形を考慮した図案です。基本20種類、妖怪・ホラー8種類、APD5種類の全33種類。実プリントでの確認は別途必要です。
 
 ### v1.10.0：白黒ラスター画像の読み込み
 - PNG・JPEG・WebP（20MB以内、各辺12,000px以下・4,000万画素以下）に対応。SVGは従来どおり4MB以内。
@@ -140,10 +143,13 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 ### Quick start
 
 1. Select one of 44 lens settings. Telephoto zooms use their longest focal length and maximum aperture at that end. Filter diameter, default thread pitch, sensor format and recommended opening are set automatically.
-2. Choose one of 25 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
+2. Choose one of 33 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.11.0: Yokai & horror series
+Eight new patterns in their own category: Ghost, Spirit flame, Sea monk, Umbrella yokai, Oni, Zombie hand, Skull and Bat. Opaque features such as eyes and mouths connect to the outer filter material; the silhouettes are designed with a 0.4 mm nozzle in mind. 33 presets in total: 20 basic, eight yokai & horror and five APD. Physical print verification is still required.
 
 ### v1.10.0: Raster image import
 - Import PNG, JPEG or WebP (up to 20 MB, 12,000 px per side, 40 megapixels). SVG remains limited to 4 MB.
