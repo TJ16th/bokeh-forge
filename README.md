@@ -1,10 +1,10 @@
-# Bokeh Forge v1.9.3 · ボケフィルター工房
+# Bokeh Forge v1.10.0 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
 ## 日本語
 
-SVGのシルエットから、カメラレンズ前面に装着するFDM用ボケフィルターを設計するブラウザアプリです。外部サービス・サーバー・アカウントは不要です。SVGと生成3Dモデルはブラウザ内で処理されます。
+SVGや白黒画像のシルエットから、カメラレンズ前面に装着するFDM用ボケフィルターを設計するブラウザアプリです。外部サービス・サーバー・アカウントは不要です。SVG・画像と生成3Dモデルはブラウザ内で処理されます。
 
 ### ライセンス・利用規約
 
@@ -17,10 +17,16 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 ### 使い方
 
 1. メーカー別のレンズプリセット（44設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
-2. 25種類の柄から選択するか、自分のSVGを読み込みます。
+2. 25種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.10.0：白黒ラスター画像の読み込み
+- PNG・JPEG・WebP（20MB以内、各辺12,000px以下・4,000万画素以下）に対応。SVGは従来どおり4MB以内。
+- 白地に黒い柄、黒地に白い柄、透明背景の柄を自動判別します。読み込み時には自動判別・しきい値50%に戻り、「開口・APD調整」で手動指定できます。グレーはしきい値で二値化されます。
+- 縦横比を保ち、最大辺1200pxのマスクに変換します。低解像度画像の細部や細い線は再現できない場合があります。
+- 既存の造形チェック、回転、ボケシミュレーション、STL・3MF出力に共通対応。画像はブラウザ内で処理され、アップロードされません。
 
 ### v1.9.3：柴犬の正面顔
 
@@ -42,7 +48,7 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 
 ### v1.8：APD比較・造形チェック・模様とレンズの拡充
 
-APD比較はAPD選択時だけ、そのプリセット欄の「ボケ味を比較する」から開きます。通常の撮影シミュレーションから独立し、別の模様やSVG選択時は元の表示へ戻ります。造形チェックは固定3MFボタンの隣に常時表示し、「確認中」「警告なし」「警告あり」「エラーあり」で状態を示します。クリックすると出力欄の詳細へ移動します。警告なしは実造形を保証しません。
+APD比較はAPD選択時だけ、そのプリセット欄の「ボケ味を比較する」から開きます。通常の撮影シミュレーションから独立し、別の模様やファイル選択時は元の表示へ戻ります。造形チェックは固定3MFボタンの隣に常時表示し、「確認中」「警告なし」「警告あり」「エラーあり」で状態を示します。クリックすると出力欄の詳細へ移動します。警告なしは実造形を保証しません。
 
 桜（五弁と切れ込み）、蝶（上下の羽・胴体・短い触角）、四つ葉のクローバー（4枚のハート形の葉）の輪郭を変更しました。80-400mm、100-400mm、100-500mm、150-500mm、150-600mm、180-600mm、200-600mm、200-800mmなど15設定を追加し、合計44設定です。各プリセットのメーカー仕様表URLはCSVと画面内に収録。ズームは望遠端の実焦点距離・開放F値で初期化し、センサーは変更可能です。
 
@@ -62,7 +68,7 @@ PCではスクロール追従するヘッダー右上、スマートフォンで
 
 ### v1.5：基本操作の簡素化
 
-通常表示はレンズ名と模様（基本プリセット・APDプリセット・SVG読み込み）の選択だけです。レンズ・光学条件、開口・APD調整、取り付け構造、造形・仕上げ、カラー刻印は個別のアコーディオンへ移動し、初期状態ではすべて閉じています。撮影・APD比較条件もアコーディオンへ移動しました。プレビュー、比較結果、寸法情報、出力、造形警告は折りたたんでいません。レンズで「手動入力 / その他」を明示的に選択すると光学条件と取り付け構造を開きます。計算・造形・出力処理と初期パラメータはv1.4から変更していません。
+通常表示はレンズ名と模様（基本プリセット・APDプリセット・SVG／画像読み込み）の選択だけです。レンズ・光学条件、開口・APD調整、取り付け構造、造形・仕上げ、カラー刻印は個別のアコーディオンへ移動し、初期状態ではすべて閉じています。撮影・APD比較条件もアコーディオンへ移動しました。プレビュー、比較結果、寸法情報、出力、造形警告は折りたたんでいません。レンズで「手動入力 / その他」を明示的に選択すると光学条件と取り付け構造を開きます。計算・造形・出力処理と初期パラメータはv1.4から変更していません。
 
 ### v1.4：デザインシステムとカラー刻印の改善
 
@@ -121,7 +127,7 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-gi
 
 ## English
 
-Bokeh Forge turns SVG silhouettes into 3D-printable custom lens-front bokeh masks. It performs geometry generation and simulation entirely in your browser, with no server or account required.
+Bokeh Forge turns SVG and raster-image silhouettes into 3D-printable custom lens-front bokeh masks. It performs geometry generation and simulation entirely in your browser, with no server or account required.
 
 ### License and terms of use
 
@@ -134,10 +140,16 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 ### Quick start
 
 1. Select one of 44 lens settings. Telephoto zooms use their longest focal length and maximum aperture at that end. Filter diameter, default thread pitch, sensor format and recommended opening are set automatically.
-2. Choose one of 25 patterns or import your own SVG.
+2. Choose one of 25 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.10.0: Raster image import
+- Import PNG, JPEG or WebP (up to 20 MB, 12,000 px per side, 40 megapixels). SVG remains limited to 4 MB.
+- Automatically detects black shapes on white, white shapes on black, and shapes on transparent backgrounds. Each import resets detection to Auto and the threshold to 50%; adjust either under Aperture/APD tuning. Gray tones are converted into a binary aperture.
+- Preserves aspect ratio and downsamples images to a maximum side of 1200 px. Small details and fine lines in low-resolution images may be lost.
+- Uses the existing printability checks, rotation, bokeh simulation and STL/3MF export. Images are processed locally and never uploaded by the app.
 
 ### v1.9.3: Front-facing Shiba Inu
 
@@ -177,7 +189,7 @@ Settings and preview start directly below the header; the introductory copy, uni
 
 ### v1.5: Simplified basic workflow
 
-Only the lens and aperture pattern selection (including APD presets and SVG) are initially visible in the settings panel. Lens/optics, aperture/APD tuning, mount, print/finish and colour inlay use initially closed disclosures. Shooting and APD comparison settings are also collapsed. Preview, results, dimensions, export and warning messages remain visible. Explicitly choosing the manual lens entry opens the lens and mount sections. Calculation, mesh generation, output and initial parameters are unchanged from v1.4.
+Only the lens and aperture pattern selection (including APD presets and SVG/image import) are initially visible in the settings panel. Lens/optics, aperture/APD tuning, mount, print/finish and colour inlay use initially closed disclosures. Shooting and APD comparison settings are also collapsed. Preview, results, dimensions, export and warning messages remain visible. Explicitly choosing the manual lens entry opens the lens and mount sections. Calculation, mesh generation, output and initial parameters are unchanged from v1.4.
 
 ### v1.4: DADS-inspired UI and improved colour inlay
 

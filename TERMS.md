@@ -24,11 +24,11 @@
 - 本アプリ、コード、プロジェクト独自のプリセットを商用サービスとして再提供、販売又は組み込むこと。
 - 企業による業務上のアプリ利用。ただし、[ライセンス](LICENSE.md) が許可する用途及び写真・映像制作に関する追加許諾の範囲は除きます。
 
-これらは本アプリ及びその生成フィルターの利用条件です。ユーザー自身のSVGそのもの、全く独立して設計されたフィルター、著作権等で保護されない形状や法令で許された利用に対して、本プロジェクトの独占的権利を主張するものではありません。
+これらは本アプリ及びその生成フィルターの利用条件です。ユーザー自身のSVG・画像そのもの、全く独立して設計されたフィルター、著作権等で保護されない形状や法令で許された利用に対して、本プロジェクトの独占的権利を主張するものではありません。
 
-### 4. 持ち込むSVG・第三者の権利
+### 4. 持ち込むSVG・画像と第三者の権利
 
-読み込むSVG、ロゴ、キャラクター、写真等は、利用者が利用・改変・出力・公開に必要な権利を確認してください。第三者の商標や製品名は適合の識別を目的としており、提携・公式認証を示しません。ユーザーの入力素材に本プロジェクトが新しい権利を取得することはありません。
+読み込むSVG・画像、ロゴ、キャラクター、写真等は、利用者が利用・改変・出力・公開に必要な権利を確認してください。第三者の商標や製品名は適合の識別を目的としており、提携・公式認証を示しません。ユーザーの入力素材に本プロジェクトが新しい権利を取得することはありません。
 
 ### 5. 造形・使用上の注意
 
@@ -38,7 +38,7 @@
 
 ### 6. プライバシー
 
-フィルターの設計、SVG読み込み、モデル生成及びシミュレーションはブラウザ内で行い、本アプリは入力SVGや出力モデルをサーバーに送信する機能を備えていません。本ウェブサイトはGitHub Pagesで配信され、配信基盤や外部リンク先には各サービスのプライバシーポリシーが適用されます。
+フィルターの設計、SVG・画像の読み込み、モデル生成及びシミュレーションはブラウザ内で行い、本アプリは入力SVG・画像や出力モデルをサーバーに送信する機能を備えていません。本ウェブサイトはGitHub Pagesで配信され、配信基盤や外部リンク先には各サービスのプライバシーポリシーが適用されます。
 
 ### 7. 問い合わせ・更新
 
@@ -65,11 +65,11 @@ As a condition of using the app, please do not do the following without separate
 - Sell, rehost or integrate the app, code or original project presets as a commercial service.
 - Use the app for corporate business operations, except for purposes permitted in the [license](LICENSE.md) and the additional permission for photography and video.
 
-These are conditions for using the app and its generated filters. The project does not claim exclusive rights over your own SVGs, wholly independently designed filters, unprotected geometry or uses permitted by law.
+These are conditions for using the app and its generated filters. The project does not claim exclusive rights over your own SVGs and images, wholly independently designed filters, unprotected geometry or uses permitted by law.
 
-### 4. Imported SVGs and third-party rights
+### 4. Imported SVGs, images and third-party rights
 
-You are responsible for ensuring that imported SVGs, logos, characters, photos and other materials can lawfully be used, modified, exported and shared as intended. Third-party product names and trademarks identify compatibility and do not imply affiliation or endorsement. The project acquires no new rights in user-supplied material.
+You are responsible for ensuring that imported SVGs, images, logos, characters, photos and other materials can lawfully be used, modified, exported and shared as intended. Third-party product names and trademarks identify compatibility and do not imply affiliation or endorsement. The project acquires no new rights in user-supplied material.
 
 ### 5. Printing and use precautions
 
@@ -79,7 +79,7 @@ To the extent permitted by law, the app and data are supplied as is. The maintai
 
 ### 6. Privacy
 
-Filter design, SVG import, geometry generation and simulation run in the browser. The app has no feature that uploads imported SVGs or generated models to a server. GitHub Pages delivers the website; hosting services and external links are governed by their respective privacy policies.
+Filter design, SVG and image import, geometry generation and simulation run in the browser. The app has no feature that uploads imported SVGs, images or generated models to a server. GitHub Pages delivers the website; hosting services and external links are governed by their respective privacy policies.
 
 ### 7. Contact and updates
 
