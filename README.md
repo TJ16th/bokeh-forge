@@ -1,4 +1,4 @@
-# Bokeh Forge v1.14.1 · ボケフィルター工房
+# Bokeh Forge v1.15.0 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -21,6 +21,9 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.15.0：手描きキャンバス
+「手描きで作る」から、マウス・ペン・タッチで白い開口を描き、消しゴムで樹脂に戻せます。ブラシ幅は現在の指定開口径に対するmm表示。Undo・Redo・全消去に対応し、描画円内の位置・大きさは固定されます（通常の画像読み込みのような自動拡大・中央揃えは行いません）。描画中は簡易なディスク形状と暫定ボケを間引いて更新し、筆を離すと設定済みのねじ・面取り・刻印等を反映した正式メッシュと造形チェックを生成します。正式メッシュの生成完了までは3MF/STL出力を無効にします。ブラシ幅が細い場合や孤立樹脂がある場合、最終形状は描画プレビューと異なることがあります。手描き作業はページを開いている間、端末内で保持されます。
 
 ### v1.14.1：通常撮影シミュレーションの線状光源
 撮影条件の「背景光源」で点光源、線状光源、両方（初期値）を切り替えられます。比較画面と光源設定を共有し、RGB線状光源は実生成開口と装着後の回転・入射瞳クリップによる幾何光学的なボケを近似します。光源の位置は背景画角、明るさは環境光露出に連動します。人物レイヤーと背景のガウス近似は従来どおりです。
@@ -159,6 +162,9 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.15.0: Freehand aperture drawing
+Draw white openings with a mouse, pen or touch, and restore opaque material with the eraser. Brush width is displayed in millimeters relative to the specified aperture diameter; Undo, Redo and Clear are available. Unlike regular image imports, freehand positions and sizes are preserved inside a fixed drawing circle. A simplified disc and approximate bokeh update at throttled intervals during strokes; releasing the pointer generates the full mesh, including selected mounting threads, chamfers, inlay and printability checks. Export stays disabled until the final mesh is ready. Fine strokes or unsupported resin islands may differ in the final mesh. The drawing is retained locally while the page remains open.
 
 ### v1.14.1: Line lights in the regular shooting simulation
 Choose point lights, line lights, or both (default) in Shooting settings → Background lights. The setting is shared with the comparison view. RGB line sources use the generated aperture, camera-mounted rotation and entrance-pupil clipping for geometric defocus; positions follow the background field of view and brightness follows ambient exposure. The sharp portrait and Gaussian background approximation are unchanged.
