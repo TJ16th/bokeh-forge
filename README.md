@@ -4,7 +4,7 @@
 
 ## 日本語
 
-SVGや白黒画像のシルエットから、カメラレンズ前面に装着するFDM用ボケフィルターを設計するブラウザアプリです。外部サービス・サーバー・アカウントは不要です。SVG・画像と生成3Dモデルはブラウザ内で処理されます。
+SVGや白黒画像のシルエットから、カメラレンズ前面に装着するFDM用ボケフィルターを設計するブラウザアプリです。設計・出力に外部サービス・サーバー・アカウントは不要です。SVG・画像と生成3Dモデルはブラウザ内で処理されます。公開サイトでは任意の利用統計を追加できます（[集計について](ANALYTICS.md)）。
 
 ### ライセンス・利用規約
 
@@ -133,7 +133,7 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-gi
 
 ## English
 
-Bokeh Forge turns SVG and raster-image silhouettes into 3D-printable custom lens-front bokeh masks. It performs geometry generation and simulation entirely in your browser, with no server or account required.
+Bokeh Forge turns SVG and raster-image silhouettes into 3D-printable custom lens-front bokeh masks. It performs geometry generation and simulation entirely in your browser, with no server or account required for design or export. Optional usage analytics are described in [Analytics](ANALYTICS.md).
 
 ### License and terms of use
 
