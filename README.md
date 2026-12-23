@@ -1,4 +1,4 @@
-# Bokeh Forge v1.14.0 · ボケフィルター工房
+# Bokeh Forge v1.14.1 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -21,6 +21,9 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.14.1：通常撮影シミュレーションの線状光源
+撮影条件の「背景光源」で点光源、線状光源、両方（初期値）を切り替えられます。比較画面と光源設定を共有し、RGB線状光源は実生成開口と装着後の回転・入射瞳クリップによる幾何光学的なボケを近似します。光源の位置は背景画角、明るさは環境光露出に連動します。人物レイヤーと背景のガウス近似は従来どおりです。
 
 ### v1.14.0：光学効果の比較と線状光源
 「光学効果」の6柄を選ぶと、円形絞りと実生成開口のボケを同じレンズ・構図・指定開口径で比較できます。APDは従来の円形＋複数スリット数の比較を維持します。比較モードの光源は点光源・線状光源・両方を選択でき、横線・縦線の拡大像と点光源の拡大像を表示します。線状光源は幾何光学的な開口PSFと線分の畳み込みで近似し、明るさ補正／同一露出を切り替えられます。実レンズの収差や回折による二線ボケを再現するものではありません。
@@ -156,6 +159,9 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.14.1: Line lights in the regular shooting simulation
+Choose point lights, line lights, or both (default) in Shooting settings → Background lights. The setting is shared with the comparison view. RGB line sources use the generated aperture, camera-mounted rotation and entrance-pupil clipping for geometric defocus; positions follow the background field of view and brightness follows ambient exposure. The sharp portrait and Gaussian background approximation are unchanged.
 
 ### v1.14.0: Optical-effects comparison and line lights
 Select any of the six optical-effect masks to compare its generated aperture with a circular reference at the same lens setting, framing and specified aperture diameter. APD retains its multi-slit comparison. Choose point lights, line lights or both; each comparison includes enlarged point, horizontal-line and vertical-line images. Line sources are approximated by convolving a geometric aperture PSF with line segments, with matched brightness or fixed exposure. Actual lens aberrations and diffraction are not simulated.
