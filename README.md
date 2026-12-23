@@ -1,4 +1,4 @@
-# Bokeh Forge v1.13.0 · ボケフィルター工房
+# Bokeh Forge v1.14.0 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -21,6 +21,9 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.14.0：光学効果の比較と線状光源
+「光学効果」の6柄を選ぶと、円形絞りと実生成開口のボケを同じレンズ・構図・指定開口径で比較できます。APDは従来の円形＋複数スリット数の比較を維持します。比較モードの光源は点光源・線状光源・両方を選択でき、横線・縦線の拡大像と点光源の拡大像を表示します。線状光源は幾何光学的な開口PSFと線分の畳み込みで近似し、明るさ補正／同一露出を切り替えられます。実レンズの収差や回折による二線ボケを再現するものではありません。
 
 ### v1.13.0：光学効果の柄を追加
 承認済みの6柄（渦巻き、二重渦、三重渦、細環状絞り、太環状絞り、二重環状絞り）を追加。環状開口の中心部を3本の放射状の支持部で外周につなぎ、FDMで孤立部分が生じない構造としました。従来のAPD5柄と合わせて「光学効果」カテゴリに11柄を収録。全49柄、6カテゴリ。環状開口は輪郭の強調やリングボケを模擬するものであり、レンズの実際の収差による二線ボケ・渦巻きボケを完全に再現するものではありません。小さい開口では造形チェックを確認してください。
@@ -153,6 +156,9 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.14.0: Optical-effects comparison and line lights
+Select any of the six optical-effect masks to compare its generated aperture with a circular reference at the same lens setting, framing and specified aperture diameter. APD retains its multi-slit comparison. Choose point lights, line lights or both; each comparison includes enlarged point, horizontal-line and vertical-line images. Line sources are approximated by convolving a geometric aperture PSF with line segments, with matched brightness or fixed exposure. Actual lens aberrations and diffraction are not simulated.
 
 ### v1.13.0: Optical effects
 Six approved apertures: Spiral, Double swirl, Triple swirl, Thin annulus, Wide annulus and Double annulus. Annular patterns use three radial supports to retain the central island. Together with the existing five APD patterns, the Optical effects category contains 11 presets (49 total across six categories). These are geometric aperture approximations of rim-enhanced or ring-shaped bokeh, not full simulations of lens aberrations. Check printability for small apertures.
