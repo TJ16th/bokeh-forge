@@ -1,10 +1,10 @@
-# Bokeh Forge v1.16.2 · ボケフィルター工房
+# Bokeh Forge v1.16.3 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
 ## 日本語
 
-SVGや白黒画像のシルエットから、カメラレンズ前面に装着するFDM用ボケフィルターを設計するブラウザアプリです。外部サービス・サーバー・アカウントは不要です。SVG・画像と生成3Dモデルはブラウザ内で処理されます。
+SVGや白黒画像のシルエットから、カメラレンズ前面に装着するFDM用ボケフィルターを設計するブラウザアプリです。設計・出力に外部サービス・サーバー・アカウントは不要です。SVG・画像と生成3Dモデルはブラウザ内で処理されます。公開サイトでは任意の利用統計を追加できます（[集計について](ANALYTICS.md)）。
 
 ### 安全上の注意
 
@@ -25,6 +25,9 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.16.3：標準板厚で両面刻印を生成
+板厚0.8mmの初期設定でレンズ側刻印が省略されていた問題を修正。両面の合計刻印深さを板厚から0.4mmを引いた範囲に制限し、標準設定では各面0.2mmを割り当てます。文字の長さ・ノズル径に応じて自動調整し、設計元表記が収まらない場合には NOT FOR SALE を優先します。安全注意のリンクおよび刻印省略時の案内も改善しました。
 
 ### v1.16.2：設計ツール名の刻印を変更
 レンズ側の上部刻印を DESIGNED WITH BOKEH FORGE に変更しました。長い文言に合わせて上側の円弧を広げ、小径では上側を2行に分け、NOT FOR SALE との余白および開口・ねじからの離隔は維持します。
@@ -158,7 +161,7 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-gi
 
 ## English
 
-Bokeh Forge turns SVG and raster-image silhouettes into 3D-printable custom lens-front bokeh masks. It performs geometry generation and simulation entirely in your browser, with no server or account required.
+Bokeh Forge turns SVG and raster-image silhouettes into 3D-printable custom lens-front bokeh masks. It performs geometry generation and simulation entirely in your browser, with no server or account required for design or export. Optional usage analytics are described in [Analytics](ANALYTICS.md).
 
 ### Safety precautions
 
@@ -179,6 +182,9 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.16.3: Reliable double-sided engravings at default thickness
+Fixes omission of lens-side engravings with the default 0.8 mm plate. The total depth is limited to plate thickness less a 0.4 mm web, with 0.2 mm on each face by default. Text size adapts to nozzle diameter and available room. If attribution cannot fit, NOT FOR SALE takes priority. Safety-link wording and marking diagnostics are also improved.
 
 ### v1.16.2: Design-tool attribution
 The upper lens-side inscription is now DESIGNED WITH BOKEH FORGE, with a wider arc (or two upper rows on smaller filters) to fit the longer attribution while preserving clearance from the sale notice, opening and threads.
