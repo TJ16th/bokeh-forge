@@ -1,4 +1,4 @@
-# Bokeh Forge v1.16.4 · ボケフィルター工房
+# Bokeh Forge v1.16.5 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -26,6 +26,10 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
 
+### v1.16.5：手描き中の正式生成をバックグラウンド化
+
+手描きでは正式な3Dメッシュ、両面刻印、造形チェックをWeb Workerで計算します。新しいストロークを描くと進行中の計算は破棄され、最新の模様だけを生成します。自動生成は描画停止後約1.5秒で開始し、手描き欄の「今すぐ造形チェック」から即時に開始できます。Worker非対応環境では同期処理にフォールバックします。刻印パターン・メッシュ・造形チェックの計算自体は従来と同じです。刻印プレビューは該当セクションを開いている間だけ描画します。
+
 ### v1.16.4：公開利用実績と手描きの軽量化
 
 公開版のフッターに累計訪問数とメインの3MF/STL出力数を表示します。管理者は [集計設定](ANALYTICS.md) を一度行うとGitHub Actionsで日次更新できます。手描き中は簡易メッシュをWeb Workerで生成（非対応環境では従来方式にフォールバック）し、プレビューの負荷に応じて更新間隔を調整し、描画停止から約0.9秒後に精密生成と造形チェックを開始します。最終生成・造形チェックの精度は従来どおりです。
@@ -43,7 +47,7 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 手描き欄から模様をSVG（512pxキャンバスの二値開口輪郭をベクターパス化、透明背景）またはPNG（512×512px・黒い開口シルエットと透明背景）として保存できます。Bokeh Forgeで保存したSVG/PNGには描画枠を識別する情報があり、通常のファイル読み込み、または手描き欄の「読み込んで編集」から描画枠内の位置・大きさを維持して復元できます。その他のSVG/PNGは手描き欄から円内に収まるよう中央配置して編集できます。読み込んだ柄はブラシ・消しゴム・Undo/Redoで再編集可能です。保存対象は模様のみで、レンズや造形設定は含みません。実寸は読み込み時の指定開口径に従います。
 
 ### v1.15.0：手描きキャンバス
-「手描きで作る」から、マウス・ペン・タッチで白い開口を描き、消しゴムで樹脂に戻せます。ブラシ幅は現在の指定開口径に対するmm表示。Undo・Redo・全消去に対応し、描画円内の位置・大きさは固定されます（通常の画像読み込みのような自動拡大・中央揃えは行いません）。描画中は簡易なディスク形状と暫定ボケを間引いて更新し、描画停止後約0.9秒で設定済みのねじ・面取り・刻印等を反映した正式メッシュと造形チェックを生成します。正式メッシュの生成完了までは3MF/STL出力を無効にします。ブラシ幅が細い場合や孤立樹脂がある場合、最終形状は描画プレビューと異なることがあります。手描き作業はページを開いている間、端末内で保持されます。
+「手描きで作る」から、マウス・ペン・タッチで白い開口を描き、消しゴムで樹脂に戻せます。ブラシ幅は現在の指定開口径に対するmm表示。Undo・Redo・全消去に対応し、描画円内の位置・大きさは固定されます（通常の画像読み込みのような自動拡大・中央揃えは行いません）。描画中は簡易なディスク形状と暫定ボケを間引いて更新し、描画停止後約1.5秒で設定済みのねじ・面取り・刻印等を反映した正式メッシュと造形チェックを生成します。正式メッシュの生成完了までは3MF/STL出力を無効にします。ブラシ幅が細い場合や孤立樹脂がある場合、最終形状は描画プレビューと異なることがあります。手描き作業はページを開いている間、端末内で保持されます。
 
 ### v1.14.1：通常撮影シミュレーションの線状光源
 撮影条件の「背景光源」で点光源、線状光源、両方（初期値）を切り替えられます。比較画面と光源設定を共有し、RGB線状光源は実生成開口と装着後の回転・入射瞳クリップによる幾何光学的なボケを近似します。光源の位置は背景画角、明るさは環境光露出に連動します。人物レイヤーと背景のガウス近似は従来どおりです。
@@ -187,6 +191,10 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
 
+### v1.16.5: Background manufacturing generation for freehand editing
+
+Full freehand geometry, both face markings and printability checks are computed in a Web Worker. Starting a new stroke cancels the obsolete calculation; only the latest drawing may be exported. Automatic generation starts after about 1.5 seconds of inactivity, or immediately using **Check printability now**. Unsupported browsers fall back to synchronous generation. The manufacturing algorithms and thresholds are unchanged. Marking preview artwork is rendered only when the relevant section is open.
+
 ### v1.16.4: Public usage totals and more responsive freehand editing
 
 The public footer displays cumulative visits and main 3MF/STL exports. Configure the [daily GitHub Actions snapshot](ANALYTICS.md) once. Freehand disc meshes are generated in a Web Worker (with a synchronous fallback), and draft previews adapt their refresh interval to rendering cost; the full manufacturing mesh and checks begin after about 0.9 seconds without drawing. Final geometry and checks retain their original precision.
@@ -204,7 +212,7 @@ The Markings and lettering panel engraves the pattern name at equal intervals ar
 Save an SVG (vector paths traced from the binary 512 px aperture mask, transparent background) or PNG (512×512 pixels, black opening silhouette on transparency) from the drawing editor. Both formats include a Bokeh Forge drawing-frame marker. Open a native saved pattern through the regular file chooser or Open to edit in the drawing editor to preserve its location and size within the drawing circle. Other SVG/PNG files can be opened in the editor, fitting and centering their silhouettes within the circle. Brush, eraser, Undo and Redo remain available after opening. The file stores the pattern only, not lens or manufacturing settings; physical dimensions follow the current aperture diameter.
 
 ### v1.15.0: Freehand aperture drawing
-Draw white openings with a mouse, pen or touch, and restore opaque material with the eraser. Brush width is displayed in millimeters relative to the specified aperture diameter; Undo, Redo and Clear are available. Unlike regular image imports, freehand positions and sizes are preserved inside a fixed drawing circle. A simplified disc and approximate bokeh update at throttled intervals during strokes; a pause of about 0.9 seconds after releasing the pointer starts generating the full mesh, including selected mounting threads, chamfers, inlay and printability checks. Export stays disabled until the final mesh is ready. Fine strokes or unsupported resin islands may differ in the final mesh. The drawing is retained locally while the page remains open.
+Draw white openings with a mouse, pen or touch, and restore opaque material with the eraser. Brush width is displayed in millimeters relative to the specified aperture diameter; Undo, Redo and Clear are available. Unlike regular image imports, freehand positions and sizes are preserved inside a fixed drawing circle. A simplified disc and approximate bokeh update at throttled intervals during strokes; a pause of about 1.5 seconds after releasing the pointer starts generating the full mesh, including selected mounting threads, chamfers, inlay and printability checks. Export stays disabled until the final mesh is ready. Fine strokes or unsupported resin islands may differ in the final mesh. The drawing is retained locally while the page remains open.
 
 ### v1.14.1: Line lights in the regular shooting simulation
 Choose point lights, line lights, or both (default) in Shooting settings → Background lights. The setting is shared with the comparison view. RGB line sources use the generated aperture, camera-mounted rotation and entrance-pupil clipping for geometric defocus; positions follow the background field of view and brightness follows ambient exposure. The sharp portrait and Gaussian background approximation are unchanged.
