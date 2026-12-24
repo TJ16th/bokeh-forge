@@ -54,7 +54,7 @@ DESIGNED WITH BOKEH FORGE や NOT FOR SALE の刻印は、本アプリによる�
 フィルターの設計、SVG・画像の読み込み、モデル生成及びシミュレーションはブラウザ内で行い、本アプリは入力SVG・画像や出力モデルをサーバーに送信する機能を備えていません。本ウェブサイトはGitHub Pagesで配信され、配信基盤や外部リンク先には各サービスのプライバシーポリシーが適用されます。
 
 
-アクセス解析を有効にした公開サイトでは、GoatCounter を使って訪問数、3MF・STL出力回数、プリセットのメーカー名・レンズ名・柄を集計します。手動設定や持ち込み柄は分類名のみを記録し、ファイル名・画像・3Dモデルは送信しません。GoatCounter は IP アドレスとブラウザ情報をセッションの判定に一時利用します。統計の送信はページ内のチェックボックスで停止できます。 [GoatCounter のプライバシー情報](https://www.goatcounter.com/help/privacy)
+アクセス解析を有効にした公開サイトでは、GoatCounter を使って訪問数、IPアドレスから推定される国・地域、3MF・STL出力回数、プリセットのメーカー名・レンズ名・柄を集計します。手動設定や持ち込み柄は分類名のみを記録し、ファイル名・画像・3Dモデルは送信しません。GoatCounter は IP アドレスとブラウザ情報をセッションの判定に一時利用します。統計の送信はページ内のチェックボックスで停止できます。 [GoatCounter のプライバシー情報](https://www.goatcounter.com/help/privacy)
 
 ### 7. 問い合わせ・更新
 
@@ -111,7 +111,7 @@ The maintainer is not responsible for damage resulting from your infringement, u
 Filter design, SVG and image import, geometry generation and simulation run in the browser. The app has no feature that uploads imported SVGs, images or generated models to a server. GitHub Pages delivers the website; hosting services and external links are governed by their respective privacy policies.
 
 
-When enabled on the public site, GoatCounter measures visits, 3MF and STL exports, and the manufacturer, lens and pattern presets used. Manual settings and imported patterns are recorded only as categories; filenames, images and generated models are not sent. GoatCounter temporarily uses IP addresses and browser information for session detection. You can disable analytics using the checkbox on the app page. [GoatCounter privacy information](https://www.goatcounter.com/help/privacy)
+When enabled on the public site, GoatCounter measures visits, approximate country/region based on IP address, 3MF and STL exports, and the manufacturer, lens and pattern presets used. Manual settings and imported patterns are recorded only as categories; filenames, images and generated models are not sent. GoatCounter temporarily uses IP addresses and browser information for session detection. You can disable analytics using the checkbox on the app page. [GoatCounter privacy information](https://www.goatcounter.com/help/privacy)
 
 ### 7. Contact and updates
 
