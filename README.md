@@ -1,4 +1,4 @@
-# Bokeh Forge v1.17.3 · ボケフィルター工房
+# Bokeh Forge v1.17.4 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -25,6 +25,10 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.17.4：出力前の造形注意
+
+常時表示の3MF出力ボタンとSTL出力欄に、造形前のスライサー確認を促す案内・安全上の注意へのリンクを追加。日英切替およびモバイルの固定出力バーに対応。出力形式・形状・造形チェックの計算は変更していません。
 
 ### v1.17.3：レンズプリセット追加
 
@@ -208,6 +212,10 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.17.4: Pre-print safety notices
+
+Added a visible reminder to check the model and settings in the slicer before printing beside the fixed 3MF button and above the STL buttons. Both languages link to the relevant safety and disclaimer section. Export formats, geometry and printability calculations are unchanged.
 
 ### v1.17.3: Lens preset added
 
