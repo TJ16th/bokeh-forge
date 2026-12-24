@@ -1,4 +1,4 @@
-# Bokeh Forge v1.16.5 · ボケフィルター工房
+# Bokeh Forge v1.17.0 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -21,10 +21,16 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 ### 使い方
 
 1. メーカー別のレンズプリセット（44設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
-2. 49種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
+2. 63種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.17.0：Holiday Edition／季節のプリセット
+
+ネイビーとシャンパンゴールドの配色、撮影した点光源のようにゆっくり移動するイルミネーション背景を追加。背景はローカルで生成し、動画のダウンロードや追加の通信はありません。背景の停止・再生、OSの動きを減らす設定、非表示タブでの停止、手描き中と正式生成中の描画抑制に対応しています。従来の2D図面と撮影条件・3MF/STL出力機能は維持しています。
+
+「クリスマス」7柄（ツリー・雪の結晶・トナカイ・ベル・プレゼント・オーナメント・雪だるま）と「お正月」9柄（富士と初日の出・鷹・茄子・鏡餅・梅の花・門松・扇・羽子板・ひつじ）を収録。従来のツリーと雪の結晶を更新し、14柄を追加して計63柄、8カテゴリ。初期表示はツリーです。鷹の翼の切り込みは幅広にし、ひつじの目は外周につなぐ短い樹脂の線で保持します。開口径・ノズル径によっては引き続き造形警告が出る場合があります。実物の造形・光学性能は未検証です。
 
 ### v1.16.5：手描き中の正式生成をバックグラウンド化
 
@@ -186,10 +192,16 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 ### Quick start
 
 1. Select one of 44 lens settings. Telephoto zooms use their longest focal length and maximum aperture at that end. Filter diameter, default thread pitch, sensor format and recommended opening are set automatically.
-2. Choose one of 49 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
+2. Choose one of 63 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.17.0: Holiday Edition and seasonal presets
+
+Deep navy and champagne-gold controls, with softly moving defocused illumination rendered locally. No video download or additional network requests. Pause or resume lights; reduced-motion preferences, hidden tabs, freehand editing and active geometry generation suppress animation. Existing technical drawings, photographic conditions and 3MF/STL exports remain available.
+
+Seven Christmas designs (tree, snowflake, reindeer, bell, gift, ornament, snowman) and nine New Year designs (Mt. Fuji and sunrise, hawk, eggplant, kagami mochi, plum blossom, kadomatsu, folding fan, hagoita, sheep). Tree and snowflake were updated; 14 additional designs bring the catalog to 63 across eight categories. The initial pattern is the Christmas tree. Hawk feather notches have wider bases; the sheep eye connects to exterior material. Printability warnings still depend on aperture and nozzle diameter. Physical print and optical tests have not been performed.
 
 ### v1.16.5: Background manufacturing generation for freehand editing
 
