@@ -41,7 +41,7 @@
 - 本アプリの光学シミュレーション、レンズプリセット、ねじ、造形チェック、モデル生成は近似であり、実機への適合、強度、安全性、耐熱性、造形・撮影結果を保証しません。スライサーで確認し、実レンズ装着前に安価な金属製フィルターリングで嵌合を試してください。無理にねじ込まないでください。
 - 造形前に材料・機材の使用条件を確認し、造形物の寸法、強度、変形、亀裂、バリ、破損や脱落のおそれを点検してください。異常のある造形物は使用せず、高温、落下、誤飲等に注意し、使用するカメラ、レンズ、3Dプリンター、材料の取扱説明書・安全上の指示に従ってください。造形チェックは安全性の認証ではありません。
 
-BOKEH FORGE や NOT FOR SALE の刻印は、本アプリによる設計及びフィルターの非商用利用条件を示すためのものです。運営者が個々の造形品を製造、検査、認証又は安全性を確認したことを示すものではありません。利用者が製造した物の安全性は、その設計、材料、造形、装着及び使用の条件にも依存します。この表示によって法令上の責任の有無が決まるものではありません。
+DESIGNED WITH BOKEH FORGE や NOT FOR SALE の刻印は、本アプリによる設計及びフィルターの非商用利用条件を示すためのものです。運営者が個々の造形品を製造、検査、認証又は安全性を確認したことを示すものではありません。利用者が製造した物の安全性は、その設計、材料、造形、装着及び使用の条件にも依存します。この表示によって法令上の責任の有無が決まるものではありません。
 
 **保証及び責任の範囲**
 
@@ -98,7 +98,7 @@ To the extent a complaint, claim or dispute arises from your unauthorized use or
 - Optical simulation, lens presets, threads, printability checks and model generation are approximations. Fit, strength, safety, heat resistance, printing and photographic results are not guaranteed. Inspect the model in a slicer and test the fit on an inexpensive metal filter ring before mounting it on an actual lens. Never force the thread.
 - Check material and equipment operating conditions before printing. Inspect the printed part for dimensional accuracy, strength, distortion, cracks, burrs, damage and risk of detachment. Do not use defective parts. Take precautions against high temperatures, falling parts and accidental ingestion. Follow the manuals and safety instructions for your camera, lens, 3D printer and materials. The printability check is not a safety certification.
 
-BOKEH FORGE and NOT FOR SALE inscriptions identify the design tool and the noncommercial conditions for filters. They do not certify that the maintainer manufactured, inspected, certified or verified the safety of any individual printed part. Safety of user-printed parts also depends on design, materials, printing, mounting and use. The inscriptions do not determine liability under applicable law.
+DESIGNED WITH BOKEH FORGE and NOT FOR SALE inscriptions identify the design tool and the noncommercial conditions for filters. They do not certify that the maintainer manufactured, inspected, certified or verified the safety of any individual printed part. Safety of user-printed parts also depends on design, materials, printing, mounting and use. The inscriptions do not determine liability under applicable law.
 
 **Warranties and scope of liability**
 
