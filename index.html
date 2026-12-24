@@ -454,7 +454,7 @@ header{background:linear-gradient(110deg,rgba(88,15,40,.92),rgba(19,43,38,.94) 5
 
 /* Print notices are visible at both download locations, without a blocking dialog. */
 .export-download{display:flex;flex-direction:column;gap:2px;width:208px;flex:none;min-width:0}
-.primary-export .export-download .export{width:100%;min-width:0}
+.primary-export .export-download .export{width:100%;min-width:0;padding-inline:10px;white-space:nowrap}
 .print-before-link,.print-before-link:visited{display:flex;justify-content:center;align-items:center;min-height:24px;text-align:center;color:#ffebb8;font-size:.8125rem;font-weight:700;line-height:1.35;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .print-before-link:hover{color:#fff}
 .print-download-warning{margin:12px 0 0;padding:12px 14px;border:1px solid #d4b779;border-left:4px solid #ffdc91;border-radius:6px;background:#3c3023e8;color:#fff4dc;font-size:.875rem;line-height:1.6}
@@ -462,7 +462,7 @@ header{background:linear-gradient(110deg,rgba(88,15,40,.92),rgba(19,43,38,.94) 5
 .print-download-warning p{margin:4px 0 0}
 .print-download-warning a,.print-download-warning a:visited{color:#ffe0a3;text-decoration:underline;text-underline-offset:3px;font-weight:700}
 .print-download-warning+.output-actions{margin-top:12px}
-@media(min-width:901px) and (max-width:1149px){.export-download{width:184px}}
+@media(min-width:901px) and (max-width:1149px){.export-download{width:184px}.primary-export .export-download .export{font-size:.875rem;padding-inline:8px}.export-download .export svg{width:20px;height:20px}}
 @media(max-width:900px){.export-download{width:100%}.print-before-link{font-size:.875rem}}
 @media(forced-colors:active){.print-download-warning{background:Canvas;color:CanvasText;border-color:CanvasText}.print-download-warning a,.print-before-link{color:LinkText}}
 
