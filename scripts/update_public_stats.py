@@ -62,55 +62,34 @@ def make_api(token):
     return get
 
 
-def matching_paths(get):
-    """Find exact path/event pairs. Missing paths legitimately count as zero."""
-    matched = {}
-    after = 0
-    for _ in range(1000):
-        response = get("/paths", {"limit": 200, "after": after})
-        rows = response.get("paths")
-        more = response.get("more", False)
-        if "paths" not in response or (rows is not None and not isinstance(rows, list)) or type(more) is not bool:
-            raise RuntimeError("Unexpected path list")
-        rows = rows or []
-        last = after
-        for row in rows:
-            if not isinstance(row, dict) or not nonnegative_int(row.get("id")) or row["id"] <= last:
-                raise RuntimeError("Invalid or unordered path IDs")
-            last = row["id"]
-            key = (row.get("path"), row.get("event", False))
-            if key in TARGETS:
-                matched[row["id"]] = key
-        if not more:
-            return matched
-        if last == after:
-            raise RuntimeError("Path pagination did not advance")
-        after = last
-    raise RuntimeError("Path pagination limit exceeded")
-
-
 def fetch_snapshot(get, as_of=None):
     as_of = (as_of or dt.datetime.now(dt.timezone.utc)).replace(minute=0, second=0, microsecond=0)
     if as_of < START:
         raise RuntimeError("System date is before the analytics collection period")
-    targets = matching_paths(get)
     counts = {key: 0 for key in TARGETS}
-    for path_id, key in targets.items():
+    # Query the documented statistics endpoint directly by exact path name.
+    # Some hosted deployments do not expose the separate /paths endpoint.
+    for key in sorted(TARGETS):
         data = get("/stats/hits", {
             "start": START.isoformat().replace("+00:00", "Z"),
             "end": as_of.isoformat().replace("+00:00", "Z"),
-            "include_paths": str(path_id),
-            "limit": 10,
+            "include_paths": key[0],
+            "path_by_name": "true",
+            "limit": 20,
         })
         hits = data.get("hits")
         if ("hits" not in data or (hits is not None and not isinstance(hits, list))
-                or data.get("more", False) or len(hits or []) > 1):
-            raise RuntimeError("Unexpected stats result")
+                or data.get("more", False)):
+            raise RuntimeError("Unexpected or incomplete stats result")
+        seen = set()
         for hit in hits or []:
-            if (not isinstance(hit, dict) or hit.get("path_id") != path_id
+            if (not isinstance(hit, dict)
                     or (hit.get("path"), hit.get("event", False)) != key
-                    or not nonnegative_int(hit.get("count"))):
+                    or not nonnegative_int(hit.get("count"))
+                    or not nonnegative_int(hit.get("path_id"))
+                    or hit["path_id"] in seen):
                 raise RuntimeError("Filtered statistics do not match requested path")
+            seen.add(hit["path_id"])
             counts[key] += hit["count"]
     visits = counts[("/bokeh-forge/", False)]
     exports = counts[("export/3mf", True)] + counts[("export/stl", True)]
