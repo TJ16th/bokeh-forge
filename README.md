@@ -1,4 +1,4 @@
-# Bokeh Forge v1.15.1 · ボケフィルター工房
+# Bokeh Forge v1.16.0 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -21,6 +21,9 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.16.0：ブランド・柄名の刻印とQRコード
+「刻印・文字」で物体側に柄名を円周に沿って刻印します。プリセットは英語名、SVGはルートの `<title>` または `<metadata>` 内のタイトル（JSONの title/name にも対応）、未設定時はファイル名が自動入力され、自由に編集できます。手描きSVGにも柄名を保存します。凹文字（初期値）と白文字（本体と別の3MFパーツ）、非表示を選択できます。レンズ側には BOKEH FORGE の控えめな凹刻印を自動生成。開口径・ねじ・接触面を避け、余白・板厚・分解能が不足する場合は刻印を省略し、造形チェックに警告を表示します。両面の実生成プレビューがあります。公開ページURLのQRコードはSVG（22.2mm角）とPNGで別ファイルとして保存できます。本体への直接刻印は行いません。実プリントでの文字・QRの視認性は未検証です。
 
 ### v1.15.1：手描きの模様ファイル保存・再編集
 手描き欄から模様をSVG（512pxキャンバスの二値開口輪郭をベクターパス化、透明背景）またはPNG（512×512px・黒い開口シルエットと透明背景）として保存できます。Bokeh Forgeで保存したSVG/PNGには描画枠を識別する情報があり、通常のファイル読み込み、または手描き欄の「読み込んで編集」から描画枠内の位置・大きさを維持して復元できます。その他のSVG/PNGは手描き欄から円内に収まるよう中央配置して編集できます。読み込んだ柄はブラシ・消しゴム・Undo/Redoで再編集可能です。保存対象は模様のみで、レンズや造形設定は含みません。実寸は読み込み時の指定開口径に従います。
@@ -165,6 +168,9 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.16.0: Branding, pattern names and QR code
+The Markings and lettering panel engraves the pattern name along the subject-side circumference. Presets use English names; imported SVGs use the root title or title in metadata (including JSON title/name), falling back to the filename. The field is editable, and freehand SVG saves preserve the name. Choose recessed (default), white lettering (a separate 3MF component), or none. The lens-facing side receives recessed BOKEH FORGE branding. Markings avoid the opening, thread and seating surfaces; insufficient clearance, thickness or resolution triggers omission and a printability warning. Both faces have generated previews. Download a separate QR SVG (22.2 mm square) or PNG for the public page, for packaging and labels rather than engraving directly on the filter. Physical print and QR readability are not verified.
 
 ### v1.15.1: Save and reopen freehand patterns
 Save an SVG (vector paths traced from the binary 512 px aperture mask, transparent background) or PNG (512×512 pixels, black opening silhouette on transparency) from the drawing editor. Both formats include a Bokeh Forge drawing-frame marker. Open a native saved pattern through the regular file chooser or Open to edit in the drawing editor to preserve its location and size within the drawing circle. Other SVG/PNG files can be opened in the editor, fitting and centering their silhouettes within the circle. Brush, eraser, Undo and Redo remain available after opening. The file stores the pattern only, not lens or manufacturing settings; physical dimensions follow the current aperture diameter.
