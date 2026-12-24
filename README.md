@@ -1,4 +1,4 @@
-# Bokeh Forge v1.15.0 · ボケフィルター工房
+# Bokeh Forge v1.15.1 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -21,6 +21,9 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.15.1：手描きの模様ファイル保存・再編集
+手描き欄から模様をSVG（512pxキャンバスの二値開口輪郭をベクターパス化、透明背景）またはPNG（512×512px・黒い開口シルエットと透明背景）として保存できます。Bokeh Forgeで保存したSVG/PNGには描画枠を識別する情報があり、通常のファイル読み込み、または手描き欄の「読み込んで編集」から描画枠内の位置・大きさを維持して復元できます。その他のSVG/PNGは手描き欄から円内に収まるよう中央配置して編集できます。読み込んだ柄はブラシ・消しゴム・Undo/Redoで再編集可能です。保存対象は模様のみで、レンズや造形設定は含みません。実寸は読み込み時の指定開口径に従います。
 
 ### v1.15.0：手描きキャンバス
 「手描きで作る」から、マウス・ペン・タッチで白い開口を描き、消しゴムで樹脂に戻せます。ブラシ幅は現在の指定開口径に対するmm表示。Undo・Redo・全消去に対応し、描画円内の位置・大きさは固定されます（通常の画像読み込みのような自動拡大・中央揃えは行いません）。描画中は簡易なディスク形状と暫定ボケを間引いて更新し、筆を離すと設定済みのねじ・面取り・刻印等を反映した正式メッシュと造形チェックを生成します。正式メッシュの生成完了までは3MF/STL出力を無効にします。ブラシ幅が細い場合や孤立樹脂がある場合、最終形状は描画プレビューと異なることがあります。手描き作業はページを開いている間、端末内で保持されます。
@@ -162,6 +165,9 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.15.1: Save and reopen freehand patterns
+Save an SVG (vector paths traced from the binary 512 px aperture mask, transparent background) or PNG (512×512 pixels, black opening silhouette on transparency) from the drawing editor. Both formats include a Bokeh Forge drawing-frame marker. Open a native saved pattern through the regular file chooser or Open to edit in the drawing editor to preserve its location and size within the drawing circle. Other SVG/PNG files can be opened in the editor, fitting and centering their silhouettes within the circle. Brush, eraser, Undo and Redo remain available after opening. The file stores the pattern only, not lens or manufacturing settings; physical dimensions follow the current aperture diameter.
 
 ### v1.15.0: Freehand aperture drawing
 Draw white openings with a mouse, pen or touch, and restore opaque material with the eraser. Brush width is displayed in millimeters relative to the specified aperture diameter; Undo, Redo and Clear are available. Unlike regular image imports, freehand positions and sizes are preserved inside a fixed drawing circle. A simplified disc and approximate bokeh update at throttled intervals during strokes; releasing the pointer generates the full mesh, including selected mounting threads, chamfers, inlay and printability checks. Export stays disabled until the final mesh is ready. Fine strokes or unsupported resin islands may differ in the final mesh. The drawing is retained locally while the page remains open.
