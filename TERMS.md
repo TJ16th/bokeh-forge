@@ -1,7 +1,9 @@
 # Bokeh Forge — 利用規約 / Terms of Use
 
 適用開始 / Effective: 2026-12-24  
-運営 / Project maintainer: [TJ16th](https://github.com/TJ16th)
+運営 / Project maintainer: [TJ16th](https://github.com/TJ16th)  
+改訂内容 / Revision: 2026-12-24：生成データの造形失敗、材料損失及び3Dプリンターの故障・破損に関する免責を明確化。  
+2026-12-24: Clarified the disclaimer for failed prints, material loss and 3D printer malfunction or damage.
 
 ## 日本語
 
@@ -39,15 +41,16 @@
 - 本アプリ及び生成されるボケフィルターは通常の創作撮影を目的とするもので、太陽・日食の観察や撮影、遮光保護、減光の安全性を保証するものではありません。太陽観察用フィルター、安全認証を受けたNDフィルター、保護具の代替にしないでください。
 - フィルターの有無にかかわらず、レンズや光学ファインダーを通して太陽や強い光源を見ないでください。カメラ・レンズをそれらに向けないでください。集光により目に回復不能な障害が生じるほか、機材の内部部品、樹脂や周囲の物が損傷・発火するおそれがあります。使用しないときはレンズキャップを装着し、直射日光の当たらない状態で保管してください。
 - 本アプリの光学シミュレーション、レンズプリセット、ねじ、造形チェック、モデル生成は近似であり、実機への適合、強度、安全性、耐熱性、造形・撮影結果を保証しません。スライサーで確認し、実レンズ装着前に安価な金属製フィルターリングで嵌合を試してください。無理にねじ込まないでください。
+- 生成されたSTL、3MF等のファイルを使用する前に、スライサーで形状、寸法及び造形経路を確認し、使用する3Dプリンター・材料に適した造形設定を選択してください。
 - 造形前に材料・機材の使用条件を確認し、造形物の寸法、強度、変形、亀裂、バリ、破損や脱落のおそれを点検してください。異常のある造形物は使用せず、高温、落下、誤飲等に注意し、使用するカメラ、レンズ、3Dプリンター、材料の取扱説明書・安全上の指示に従ってください。造形チェックは安全性の認証ではありません。
 
 DESIGNED WITH BOKEH FORGE や NOT FOR SALE の刻印は、本アプリによる設計及びフィルターの非商用利用条件を示すためのものです。運営者が個々の造形品を製造、検査、認証又は安全性を確認したことを示すものではありません。利用者が製造した物の安全性は、その設計、材料、造形、装着及び使用の条件にも依存します。この表示によって法令上の責任の有無が決まるものではありません。
 
 **保証及び責任の範囲**
 
-本アプリと生成データは現状のまま提供され、法令上必要なものを除き、正確性、完全性、特定用途への適合性、継続提供その他の保証を行いません。利用者は用途の選択、素材の権利確認、造形、装着、点検及び使用について自ら判断し、必要な安全対策を行ってください。
+本アプリと生成データ（STL、3MF等）は現状のまま提供され、法令上必要なものを除き、正確性、完全性、特定用途への適合性、継続提供、スライサー・3Dプリンターとの互換性、造形の成功その他の保証を行いません。利用者は用途の選択、素材の権利確認、造形、装着、点検及び使用について自ら判断し、必要な安全対策を行ってください。
 
-利用者の権利侵害、取扱い上の注意に反する使用、改変、造形又は装着等に起因する損害（身体の傷害、機材・財産の破損、火災、第三者との紛争等）について、運営者が適用法令上責任を負わない範囲で、運営者は責任を負いません。本規定は、運営者の故意・過失等により法令上生じる責任、製造物責任その他法令により免除・制限できない責任及び強行法規・消費者保護法令による権利を排除・制限するものではありません。
+利用者の権利侵害、取扱い上の注意に反する使用、生成データ（STL、3MF等）の利用、改変、造形又は装着等に起因する損害（造形失敗・中断・不良、フィラメント等の造形材料及び消耗品の損失、3Dプリンター及びその部品の故障・破損、身体の傷害、その他の機材・財産の破損、火災、第三者との紛争等）について、運営者が適用法令上責任を負わない範囲で、運営者は責任を負いません。本規定は、運営者の故意・過失等により法令上生じる責任、製造物責任その他法令により免除・制限できない責任及び強行法規・消費者保護法令による権利を排除・制限するものではありません。
 
 ### 6. プライバシー
 
@@ -96,15 +99,16 @@ To the extent a complaint, claim or dispute arises from your unauthorized use or
 - The app and generated bokeh filters are intended for ordinary creative photography. They are not designed or certified for observing or photographing the sun or eclipses, for protective light shielding, or for safe light attenuation. Do not use them as substitutes for solar observation filters, safety-certified neutral-density filters, or protective equipment.
 - Never view the sun or powerful light sources through a lens or optical viewfinder, with or without these filters. Do not point a camera or lens at such sources. Concentrated light can cause permanent eye injury, as well as damage or ignition of internal equipment parts, plastics or nearby objects. When not in use, fit a lens cap and store the equipment out of direct sunlight.
 - Optical simulation, lens presets, threads, printability checks and model generation are approximations. Fit, strength, safety, heat resistance, printing and photographic results are not guaranteed. Inspect the model in a slicer and test the fit on an inexpensive metal filter ring before mounting it on an actual lens. Never force the thread.
+- Before printing with a generated STL, 3MF or similar file, check its geometry, dimensions and toolpaths in a slicer and select printing settings appropriate for your 3D printer and materials.
 - Check material and equipment operating conditions before printing. Inspect the printed part for dimensional accuracy, strength, distortion, cracks, burrs, damage and risk of detachment. Do not use defective parts. Take precautions against high temperatures, falling parts and accidental ingestion. Follow the manuals and safety instructions for your camera, lens, 3D printer and materials. The printability check is not a safety certification.
 
 DESIGNED WITH BOKEH FORGE and NOT FOR SALE inscriptions identify the design tool and the noncommercial conditions for filters. They do not certify that the maintainer manufactured, inspected, certified or verified the safety of any individual printed part. Safety of user-printed parts also depends on design, materials, printing, mounting and use. The inscriptions do not determine liability under applicable law.
 
 **Warranties and scope of liability**
 
-The app and generated data are provided as is, without warranties of accuracy, completeness, fitness for a particular purpose, continued availability or other assurances, except where required by applicable law. You are responsible for choosing the intended use, checking rights in your materials, printing, fitting, inspection and use, and for taking appropriate safety precautions.
+The app and generated data (STL, 3MF, etc.) are provided as is, without warranties of accuracy, completeness, fitness for a particular purpose, continued availability, compatibility with slicers or 3D printers, successful printing, or other assurances, except where required by applicable law. You are responsible for choosing the intended use, checking rights in your materials, printing, fitting, inspection and use, and for taking appropriate safety precautions.
 
-The maintainer is not responsible for damage resulting from your infringement, use contrary to the precautions, modification, printing or fitting (including personal injury, equipment or property damage, fire or third-party disputes) to the extent the maintainer has no liability under applicable law. Nothing in this clause limits or excludes liability imposed by applicable law for the maintainer's intent or negligence, product liability or other liability that cannot lawfully be excluded or limited, or any mandatory legal or consumer protections.
+The maintainer is not responsible for losses or damage resulting from your infringement, use contrary to the precautions, use of generated data (STL, 3MF, etc.), modification, printing or fitting (including failed, interrupted or defective prints, loss of printing materials such as filament and other consumables, malfunction or damage of 3D printers or their components, personal injury, other equipment or property damage, fire or third-party disputes) to the extent the maintainer has no liability under applicable law. Nothing in this clause limits or excludes liability imposed by applicable law for the maintainer's intent or negligence, product liability or other liability that cannot lawfully be excluded or limited, or any mandatory legal or consumer protections.
 
 ### 6. Privacy
 
