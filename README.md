@@ -1,4 +1,4 @@
-# Bokeh Forge v1.17.0 · ボケフィルター工房
+# Bokeh Forge v1.17.1 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -25,6 +25,10 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.17.1：より華やかなイルミネーションと半透明パネル
+
+クリスマスの赤とエメラルドグリーンを強調した半透明パネルに更新。背景光は円・星・ハート・ツリー・雪の結晶・ベル・梅・オーナメントの既存デザインを、異なるタイミングで柔らかく切り替えながら動かします。事前生成した光のスプライトを使用し、描画中・モデル生成中の背景描画抑制は維持しています。3Dプレビューはミント色の背景と濃い緑のモデルにしてコントラストを改善しました（表示色のみ、出力形状・色パーツには影響しません）。季節カテゴリの配置と撮影シミュレーションの文字の視認性も改善。鷹とひつじを含む模様の形状はv1.17.0のままです。
 
 ### v1.17.0：Holiday Edition／季節のプリセット
 
@@ -196,6 +200,10 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.17.1: More festive lights and translucent panels
+
+Ruby and emerald glass panels reveal moving, staggered transitions between circular bokeh and existing star, heart, tree, snowflake, bell, plum and ornament apertures. The cached light sprites preserve background suppression during freehand work and mesh generation. A pale mint stage and deep green 3D model improve contrast; display colors do not alter output geometry or color parts. Seasonal category layout and simulation-caption contrast were also improved. All aperture shapes remain the same as v1.17.0.
 
 ### v1.17.0: Holiday Edition and seasonal presets
 
