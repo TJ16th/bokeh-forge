@@ -1,6 +1,6 @@
 # Bokeh Forge — 利用規約 / Terms of Use
 
-適用開始 / Effective: 2026-12-23  
+適用開始 / Effective: 2026-12-24  
 運営 / Project maintainer: [TJ16th](https://github.com/TJ16th)
 
 ## 日本語
@@ -28,13 +28,24 @@
 
 ### 4. 持ち込むSVG・画像と第三者の権利
 
-読み込むSVG・画像、ロゴ、キャラクター、写真等は、利用者が利用・改変・出力・公開に必要な権利を確認してください。第三者の商標や製品名は適合の識別を目的としており、提携・公式認証を示しません。ユーザーの入力素材に本プロジェクトが新しい権利を取得することはありません。
+利用者は、読み込むSVG・画像、ロゴ、キャラクター、写真、手描きの模様その他の素材について、著作権、商標権、肖像・プライバシーに関する権利等を確認し、利用、改変、造形、出力及び公開に必要な許諾を取得するか、法令上許される範囲で利用してください。本アプリは素材の権利関係を審査せず、必要な許諾を与えるものではありません。
 
-### 5. 造形・使用上の注意
+利用者による無断利用その他の第三者の権利侵害に起因して生じた苦情・請求・紛争は、利用者に責任があり運営者に法令上の責任がない範囲で、利用者自身の責任と費用で対応してください。第三者の商標や製品名は適合の識別を目的としており、提携・公式認証を示しません。ユーザーの入力素材に本プロジェクトが新しい権利を取得することはありません。
 
-本アプリの光学シミュレーション、レンズプリセット、ねじ、造形チェック、モデル生成は近似であり、実機への適合、強度、安全性、造形・撮影結果を保証しません。スライサーで確認し、実レンズ装着前に安価な金属製フィルターリングで試し、無理にねじ込まないでください。造形・使用は利用者の判断と責任で行ってください。
+### 5. 造形・使用上の注意と免責
 
-法令が許す範囲で、本アプリ及びデータは現状のまま提供されます。運営者は、法令上免責できない場合を除き、利用や利用不能に伴う損害について責任を負いません。適用される強行法規や消費者保護法令による権利は制限されません。
+**危険：太陽・強い光源には使用しないでください。失明、火傷、発火・火災、撮影機材の破損のおそれがあります。**
+
+- 本アプリ及び生成されるボケフィルターは通常の創作撮影を目的とするもので、太陽・日食の観察や撮影、遮光保護、減光の安全性を保証するものではありません。太陽観察用フィルター、安全認証を受けたNDフィルター、保護具の代替にしないでください。
+- フィルターの有無にかかわらず、レンズや光学ファインダーを通して太陽や強い光源を見ないでください。カメラ・レンズをそれらに向けないでください。集光により目に回復不能な障害が生じるほか、機材の内部部品、樹脂や周囲の物が損傷・発火するおそれがあります。使用しないときはレンズキャップを装着し、直射日光の当たらない状態で保管してください。
+- 本アプリの光学シミュレーション、レンズプリセット、ねじ、造形チェック、モデル生成は近似であり、実機への適合、強度、安全性、耐熱性、造形・撮影結果を保証しません。スライサーで確認し、実レンズ装着前に安価な金属製フィルターリングで嵌合を試してください。無理にねじ込まないでください。
+- 造形前に材料・機材の使用条件を確認し、造形物の寸法、強度、変形、亀裂、バリ、破損や脱落のおそれを点検してください。異常のある造形物は使用せず、高温、落下、誤飲等に注意し、使用するカメラ、レンズ、3Dプリンター、材料の取扱説明書・安全上の指示に従ってください。造形チェックは安全性の認証ではありません。
+
+**保証及び責任の範囲**
+
+本アプリと生成データは現状のまま提供され、法令上必要なものを除き、正確性、完全性、特定用途への適合性、継続提供その他の保証を行いません。利用者は用途の選択、素材の権利確認、造形、装着、点検及び使用について自ら判断し、必要な安全対策を行ってください。
+
+利用者の権利侵害、取扱い上の注意に反する使用、改変、造形又は装着等に起因する損害（身体の傷害、機材・財産の破損、火災、第三者との紛争等）について、運営者が適用法令上責任を負わない範囲で、運営者は責任を負いません。本規定は、運営者の故意・過失等により法令上生じる責任、製造物責任その他法令により免除・制限できない責任及び強行法規・消費者保護法令による権利を排除・制限するものではありません。
 
 ### 6. プライバシー
 
@@ -72,13 +83,24 @@ These are conditions for using the app and its generated filters. The project do
 
 ### 4. Imported SVGs, images and third-party rights
 
-You are responsible for ensuring that imported SVGs, images, logos, characters, photos and other materials can lawfully be used, modified, exported and shared as intended. Third-party product names and trademarks identify compatibility and do not imply affiliation or endorsement. The project acquires no new rights in user-supplied material.
+You are responsible for checking copyright, trademarks, likeness and privacy rights, and other applicable rights in imported SVGs, images, logos, characters, photographs, freehand drawings and other materials. Obtain any permission necessary for the intended use, modification, printing, export and publication, or rely on a lawful exception. The app does not review rights in user materials or grant any necessary permission.
 
-### 5. Printing and use precautions
+To the extent a complaint, claim or dispute arises from your unauthorized use or other infringement of third-party rights for which you, and not the maintainer, are legally responsible, you are responsible for resolving it at your own expense. Third-party product names and trademarks identify compatibility and do not imply affiliation or endorsement. The project acquires no new rights in user-supplied material.
 
-Optical simulation, lens presets, threads, printability checks and model generation are approximations. Fit, strength, safety, printing and photographic results are not guaranteed. Inspect the model in your slicer, test with an inexpensive metal filter ring before fitting to an actual lens, and never force the thread. Print and use at your own discretion and responsibility.
+### 5. Printing, safety precautions and disclaimer
 
-To the extent permitted by law, the app and data are supplied as is. The maintainer is not liable for damage arising from use or inability to use them, except where liability cannot lawfully be excluded. Mandatory legal and consumer protections are unaffected.
+**DANGER: Do not use with the sun or powerful light sources. Risk of blindness, burns, ignition or fire, and damage to photographic equipment.**
+
+- The app and generated bokeh filters are intended for ordinary creative photography. They are not designed or certified for observing or photographing the sun or eclipses, for protective light shielding, or for safe light attenuation. Do not use them as substitutes for solar observation filters, safety-certified neutral-density filters, or protective equipment.
+- Never view the sun or powerful light sources through a lens or optical viewfinder, with or without these filters. Do not point a camera or lens at such sources. Concentrated light can cause permanent eye injury, as well as damage or ignition of internal equipment parts, plastics or nearby objects. When not in use, fit a lens cap and store the equipment out of direct sunlight.
+- Optical simulation, lens presets, threads, printability checks and model generation are approximations. Fit, strength, safety, heat resistance, printing and photographic results are not guaranteed. Inspect the model in a slicer and test the fit on an inexpensive metal filter ring before mounting it on an actual lens. Never force the thread.
+- Check material and equipment operating conditions before printing. Inspect the printed part for dimensional accuracy, strength, distortion, cracks, burrs, damage and risk of detachment. Do not use defective parts. Take precautions against high temperatures, falling parts and accidental ingestion. Follow the manuals and safety instructions for your camera, lens, 3D printer and materials. The printability check is not a safety certification.
+
+**Warranties and scope of liability**
+
+The app and generated data are provided as is, without warranties of accuracy, completeness, fitness for a particular purpose, continued availability or other assurances, except where required by applicable law. You are responsible for choosing the intended use, checking rights in your materials, printing, fitting, inspection and use, and for taking appropriate safety precautions.
+
+The maintainer is not responsible for damage resulting from your infringement, use contrary to the precautions, modification, printing or fitting (including personal injury, equipment or property damage, fire or third-party disputes) to the extent the maintainer has no liability under applicable law. Nothing in this clause limits or excludes liability imposed by applicable law for the maintainer's intent or negligence, product liability or other liability that cannot lawfully be excluded or limited, or any mandatory legal or consumer protections.
 
 ### 6. Privacy
 
