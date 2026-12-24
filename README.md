@@ -1,4 +1,4 @@
-# Bokeh Forge v1.17.2 · ボケフィルター工房
+# Bokeh Forge v1.17.3 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -20,11 +20,15 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 
 ### 使い方
 
-1. メーカー別のレンズプリセット（44設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
+1. メーカー別のレンズプリセット（45設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
 2. 63種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.17.3：レンズプリセット追加
+
+OM SYSTEM / Olympus M.ZUIKO DIGITAL ED 75-300mm F4.8-6.7（初代・II共通）を追加。望遠端300mm、F6.7、フィルター径58mm、マイクロフォーサーズです。
 
 ### v1.17.2：プレビューのイルミネーション背景
 
@@ -199,11 +203,15 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 
 ### Quick start
 
-1. Select one of 44 lens settings. Telephoto zooms use their longest focal length and maximum aperture at that end. Filter diameter, default thread pitch, sensor format and recommended opening are set automatically.
+1. Select one of 45 lens settings. Telephoto zooms use their longest focal length and maximum aperture at that end. Filter diameter, default thread pitch, sensor format and recommended opening are set automatically.
 2. Choose one of 63 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.17.3: Lens preset added
+
+Added OM SYSTEM / Olympus M.ZUIKO DIGITAL ED 75-300mm F4.8-6.7 (original and II): 300mm, f/6.7, 58mm filter, Micro Four Thirds.
 
 ### v1.17.2: Illuminated preview stages
 
