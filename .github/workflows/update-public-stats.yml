@@ -1,0 +1,53 @@
+name: Update public usage totals
+on:
+  schedule:
+    - cron: '17 21 * * *' # Approximately 06:17 JST each day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bokeh-forge-public-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && github.repository == 'TJ16th/bokeh-forge'
+    timeout-minutes: 10
+    steps:
+      - name: Check out the aggregation script
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Collect aggregate data from GoatCounter
+        env:
+          GOATCOUNTER_API_TOKEN: ${{ secrets.GOATCOUNTER_API_TOKEN }}
+        run: python3 scripts/update_public_stats.py "$RUNNER_TEMP/bokeh-public-stats.json"
+      - name: Publish the two counts only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          snapshot="$RUNNER_TEMP/bokeh-public-stats.json"
+          if [ ! -f "$snapshot" ]; then
+            echo "No new snapshot; existing public totals are unchanged."
+            exit 0
+          fi
+          export OLD_SHA
+          OLD_SHA=$(gh api "repos/$GITHUB_REPOSITORY/contents/public-stats.json?ref=main" --jq .sha)
+          export SNAPSHOT="$snapshot"
+          python3 - <<'PY' > "$RUNNER_TEMP/bokeh-public-stats-put.json"
+          import base64, json, os, pathlib
+          raw = pathlib.Path(os.environ["SNAPSHOT"]).read_bytes()
+          print(json.dumps({
+              "message": "Update public usage totals",
+              "branch": "main",
+              "sha": os.environ["OLD_SHA"],
+              "content": base64.b64encode(raw).decode("ascii"),
+          }))
+          PY
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/public-stats.json" --input "$RUNNER_TEMP/bokeh-public-stats-put.json" > /dev/null
+          echo "Public usage totals updated."
