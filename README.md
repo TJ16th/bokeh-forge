@@ -1,10 +1,14 @@
-# Bokeh Forge v1.16.0 · ボケフィルター工房
+# Bokeh Forge v1.16.1 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
 ## 日本語
 
 SVGや白黒画像のシルエットから、カメラレンズ前面に装着するFDM用ボケフィルターを設計するブラウザアプリです。外部サービス・サーバー・アカウントは不要です。SVG・画像と生成3Dモデルはブラウザ内で処理されます。
+
+### 安全上の注意
+
+**太陽・日食の観察や撮影には使用しないでください。** 太陽や強い光源にレンズを向けないでください。失明、火災、機材破損のおそれがあります。安全性の認証を行った製品ではありません。詳細は[利用規約の安全上の注意](https://tj16th.github.io/bokeh-forge/terms.html#safety-ja)をご確認ください。
 
 ### ライセンス・利用規約
 
@@ -22,8 +26,8 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
 
-### v1.16.0：ブランド・柄名の刻印とQRコード
-「刻印・文字」で物体側に柄名を円周に沿って刻印します。プリセットは英語名、SVGはルートの `<title>` または `<metadata>` 内のタイトル（JSONの title/name にも対応）、未設定時はファイル名が自動入力され、自由に編集できます。手描きSVGにも柄名を保存します。凹文字（初期値）と白文字（本体と別の3MFパーツ）、非表示を選択できます。レンズ側には BOKEH FORGE の控えめな凹刻印を自動生成。開口径・ねじ・接触面を避け、余白・板厚・分解能が不足する場合は刻印を省略し、造形チェックに警告を表示します。両面の実生成プレビューがあります。公開ページURLのQRコードはSVG（22.2mm角）とPNGで別ファイルとして保存できます。本体への直接刻印は行いません。実プリントでの文字・QRの視認性は未検証です。
+### v1.16.1：対角のブランド・非売品刻印と繰り返し柄名
+「刻印・文字」で物体側に柄名を円周に沿って等間隔に刻印します。文字列の長さ・余白に応じて最大5回繰り返し、カラー柄刻印がある場合は重ならないよう配置と回数を調整します。プリセットは英語名、SVGはルートの `<title>` または `<metadata>` 内のタイトル（JSONの title/name にも対応）、未設定時はファイル名が自動入力され、自由に編集できます。手描きSVGにも柄名を保存します。凹文字（初期値）と白文字（本体と別の3MFパーツ）、非表示を選択できます。レンズ側には BOKEH FORGE（上）と NOT FOR SALE（下）を180°対角の凹文字として自動生成します。開口径・ねじ・接触面を避け、余白・板厚・分解能が不足する場合は刻印を省略し、造形チェックに警告を表示します。両面の実生成プレビューがあります。QRコード保存機能は削除しました。実プリントでの文字の視認性は未検証です。
 
 ### v1.15.1：手描きの模様ファイル保存・再編集
 手描き欄から模様をSVG（512pxキャンバスの二値開口輪郭をベクターパス化、透明背景）またはPNG（512×512px・黒い開口シルエットと透明背景）として保存できます。Bokeh Forgeで保存したSVG/PNGには描画枠を識別する情報があり、通常のファイル読み込み、または手描き欄の「読み込んで編集」から描画枠内の位置・大きさを維持して復元できます。その他のSVG/PNGは手描き欄から円内に収まるよう中央配置して編集できます。読み込んだ柄はブラシ・消しゴム・Undo/Redoで再編集可能です。保存対象は模様のみで、レンズや造形設定は含みません。実寸は読み込み時の指定開口径に従います。
@@ -153,6 +157,10 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-gi
 
 Bokeh Forge turns SVG and raster-image silhouettes into 3D-printable custom lens-front bokeh masks. It performs geometry generation and simulation entirely in your browser, with no server or account required.
 
+### Safety precautions
+
+**Not for solar or eclipse viewing or photography.** Do not point the lens at the sun or powerful light sources. Risk of blindness, fire and equipment damage. These filters are not safety-certified. See the [safety terms](https://tj16th.github.io/bokeh-forge/terms.html#safety-en).
+
 ### License and terms of use
 
 Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncommercial License 1.0.0; original patterns, images and protected filter designs are under CC BY-NC 4.0, to the extent the project can license them. Additional permission covers commercial photography and video by individuals and sole proprietors. Selling filter data or physical filters, or commercializing the app, requires separate permission.
@@ -169,8 +177,8 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
 
-### v1.16.0: Branding, pattern names and QR code
-The Markings and lettering panel engraves the pattern name along the subject-side circumference. Presets use English names; imported SVGs use the root title or title in metadata (including JSON title/name), falling back to the filename. The field is editable, and freehand SVG saves preserve the name. Choose recessed (default), white lettering (a separate 3MF component), or none. The lens-facing side receives recessed BOKEH FORGE branding. Markings avoid the opening, thread and seating surfaces; insufficient clearance, thickness or resolution triggers omission and a printability warning. Both faces have generated previews. Download a separate QR SVG (22.2 mm square) or PNG for the public page, for packaging and labels rather than engraving directly on the filter. Physical print and QR readability are not verified.
+### v1.16.1: Opposite-side non-sale branding and repeated pattern names
+The Markings and lettering panel engraves the pattern name at equal intervals around the subject-side circumference, repeating it up to five times according to text length and clearance. The layout and count adapt to avoid the separate color motif. Presets use English names; imported SVGs use the root title or title in metadata (including JSON title/name), falling back to the filename. The field is editable, and freehand SVG saves preserve the name. Choose recessed (default), white lettering (a separate 3MF component), or none. The lens-facing side receives recessed BOKEH FORGE (top) and NOT FOR SALE (bottom), 180° apart. Markings avoid the opening, thread and seating surfaces; insufficient clearance, thickness or resolution triggers omission and a printability warning. Both faces have generated previews. The QR download feature has been removed. Physical print readability is not verified.
 
 ### v1.15.1: Save and reopen freehand patterns
 Save an SVG (vector paths traced from the binary 512 px aperture mask, transparent background) or PNG (512×512 pixels, black opening silhouette on transparency) from the drawing editor. Both formats include a Bokeh Forge drawing-frame marker. Open a native saved pattern through the regular file chooser or Open to edit in the drawing editor to preserve its location and size within the drawing circle. Other SVG/PNG files can be opened in the editor, fitting and centering their silhouettes within the circle. Brush, eraser, Undo and Redo remain available after opening. The file stores the pattern only, not lens or manufacturing settings; physical dimensions follow the current aperture diameter.
