@@ -32,3 +32,15 @@ GoatCounter は国・地域はIPアドレスに基づく推定です。約8時�
 Set `ANALYTICS_ENDPOINT` to your public GoatCounter count URL only after registering a site. Until then, analytics is disabled, and no external analytics script is loaded. Keep session tracking and location collection enabled for visitor estimates and country statistics. Only successful file-generation/download-initiation events (not preview or selection changes) count; export events use `no_session: true`. Main exports generate one event each for the format, selected manufacturer, full lens preset name and pattern. Inlay-only exports are separate. Custom uploads and manual lenses are grouped without transmitting filenames or contents. Analytics can be disabled in the UI and honors DNT/GPC signals; offline/local copies never send analytics. Visitors are session estimates, not distinct long-term people.
 
 References: [events](https://www.goatcounter.com/help/events), [JavaScript API](https://www.goatcounter.com/help/js), [sessions](https://www.goatcounter.com/help/sessions).
+
+## 公開用カウンターの日次更新 / Public usage totals
+
+公開ページのフッターに累計訪問数と3Dモデル出力数を表示します。累計訪問数は `/bokeh-forge/` のGoatCounter訪問数、3Dモデル出力数は `export/3mf` と `export/stl` の合計です。刻印専用STLやメーカー・レンズ・柄のイベントを重複加算しません。実プリント数ではありません。
+
+1. [GoatCounter](https://bokeh-forge.goatcounter.com/) にログインし、アカウントメニュー → API から統計の読み取り（Read statistics）のみを許可したAPIトークンを作成します。
+2. [リポジトリのActions secrets](https://github.com/TJ16th/bokeh-forge/settings/secrets/actions) から New repository secret を選択し、名前を `GOATCOUNTER_API_TOKEN`、値を発行されたトークンにします。トークンをチャットやコード、Issueに貼り付けないでください。
+3. [Actions → Update public usage totals](https://github.com/TJ16th/bokeh-forge/actions/workflows/update-public-stats.yml) を開いて Run workflow を選び、mainブランチで実行します。毎日21:17 UTC（日本時間翌日06:17）頃にも自動実行します。GitHubのスケジュールは混雑時に遅れることがあります。
+
+更新処理は `scripts/update_public_stats.py` がGoatCounterの公式APIから2026-12-01（集計開始前）以降の対象パスの集計値だけを取得し、最新の完了した時間帯までを `public-stats.json` に保存します。このJSONは公開情報として扱い、訪問数・3Dモデル出力数・集計時点以外は保存しません。ブラウザはGitHubのrawファイルのみを読み込み、APIトークンは取得しません。GitHub Pagesの再デプロイや公開ダッシュボードの有効化は不要です。初回集計前は数値を「—」と表示し、集計に失敗した場合は前回正常に取得した値を維持します。ローカル/オフライン版ではカウンターは表示されません。
+
+GitHub Actions reads aggregate visitor and 3MF/geometry STL export counts with a read-only GoatCounter API token stored as the `GOATCOUNTER_API_TOKEN` repository secret. Run **Update public usage totals** manually after setup. It runs daily at 21:17 UTC, updates only `public-stats.json`, and never publishes the token, detailed analytics or user data. The footer reads that public snapshot directly from GitHub and shows its as-of time. Inlay-only exports are excluded. A failed update preserves the last successful snapshot; before the first update the counts remain unavailable.
