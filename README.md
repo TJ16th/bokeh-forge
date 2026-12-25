@@ -1,4 +1,4 @@
-# Bokeh Forge v1.17.4 · ボケフィルター工房
+# Bokeh Forge v1.18.0 · ボケフィルター工房
 
 **[日本語](#日本語)** | **[English](#english)**
 
@@ -20,11 +20,15 @@ Bokeh Forge は非商用利用のための無料ツールです。ソフトウ�
 
 ### 使い方
 
-1. メーカー別のレンズプリセット（45設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
+1. メーカー・マウントで絞り込み、レンズプリセット（315設定）を選択。ズームは望遠端・開放F値、フィルター呼び径・ねじピッチ・撮像フォーマット・推奨開口径が自動入力されます。必要に応じて手動調整してください。
 2. 63種類の柄から選択するか、自分のSVGまたは白黒画像（PNG・JPEG・WebP）を読み込みます。
 3. 開口包絡円径・回転・取り付け構造・板厚を設定。ノズル径に応じて造形チェックを確認します。
 4. 必要に応じてローレット、真上の切り欠き、面取り（初期刃先厚0.4mm）、カラー刻印を選択します。
 5. 初期画面の3Dモデルと撮影シミュレーションを同時に確認し、3MFまたはSTLを保存します。
+
+### v1.18.0：旧一眼レフ用レンズとメーカー・マウント絞り込み
+
+旧一眼レフ用の273仕様グループ（既存5設定を含む）を反映し、現行プリセットのXマウント版2設定も分離した結果、計315設定・10メーカー・14マウント系統となりました。メーカーはレンズの製造元、マウントはレンズの対応規格で、他社製レンズは確認できた複数のマウントに表示されます。絞り込みは相互に連動し、該当しなくなったレンズは手動入力に戻ります（寸法は保持）。旧製品は同じ望遠端・開放F値・フィルター径・撮像フォーマットの世代をまとめた設定を含みます。仕様・対応マウントは公式資料と参考資料を併用しており、必ず実機と型番別の仕様をご確認ください。センサーはレンズの標準対応フォーマットで、実際のカメラに合わせて手動変更できます。Four ThirdsとMicro Four Thirdsは別マウントです。[lens-presets.csv](lens-presets.csv) にマウント、資料の種別、同仕様の別名称を追加しています。個別製品・全マウント版の実機検証は行っていません。
 
 ### v1.17.4：出力前の造形注意
 
@@ -207,11 +211,15 @@ Bokeh Forge is free for noncommercial use. The software is under PolyForm Noncom
 
 ### Quick start
 
-1. Select one of 45 lens settings. Telephoto zooms use their longest focal length and maximum aperture at that end. Filter diameter, default thread pitch, sensor format and recommended opening are set automatically.
+1. Filter by lens manufacturer and mount, then select one of 315 lens settings. Telephoto zooms use their longest focal length and maximum aperture at that end. Filter diameter, default thread pitch, sensor format and recommended opening are set automatically.
 2. Choose one of 63 patterns or import your own SVG or black-and-white image (PNG, JPEG or WebP).
 3. Set aperture diameter, rotation, mount type, plate thickness and nozzle diameter. Review the printability check.
 4. Optionally enable the fluted grip, top orientation notch, chamfer (default edge thickness 0.4 mm), and color inlay.
 5. Review the 3D model and portrait bokeh simulation side by side, then download a 3MF or STL.
+
+### v1.18.0: Legacy DSLR lens presets and manufacturer/mount filters
+
+315 settings across 10 manufacturers and 14 mount families, including 273 legacy groups (5 existing settings) and 2 separated X-mount variants. The manufacturer is the lens maker, and mounts refer to native mount versions. Third-party lenses can appear under more than one mount. Both filters are linked; if a previously selected lens is excluded, manual mode retains the existing dimensions. Identical tele-end specifications across generations may share a preset. Official and reference sources are used: verify the exact lens and thread size on your hardware. Sensor format defaults to lens coverage; adjust it to your actual camera. Four Thirds and Micro Four Thirds remain separate mounts. [lens-presets.csv](lens-presets.csv) includes mounts, source kind, and aliases. Physical lens/print compatibility has not been tested.
 
 ### v1.17.4: Pre-print safety notices
 
